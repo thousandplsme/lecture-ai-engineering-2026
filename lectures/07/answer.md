@@ -176,6 +176,6 @@ Plan: 0 to add, 1 to change, 0 to destroy.
 
 ## 片付け
 
-- 片付けの状況：後で行う（予定の時期：課題提出後）
-- `terraform destroy` の最後の行：
-- state 用のバケットの削除（`delete-state-bucket.sh` の最後の行。バケット名に含まれるアカウント ID は伏せます）：
+- 片付けの状況：済
+- `terraform destroy` の最後の行：Destroy complete! Resources: 36 destroyed.
+- state 用のバケットの削除：バケット simplechat-tfstate-<ACCOUNT_ID>-us-east-1 を削除しました。
